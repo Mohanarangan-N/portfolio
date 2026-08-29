@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Balanced Plate — Mohanarangan N.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&family=Space+Mono&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="prog"></div><div id="cur"></div><div id="cur2"></div>
+<nav>
+  <a href="index.html" class="nav-logo">Mohanarangan N.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-badge">Open to work</div>
+</nav>
+
+<div class="proj-hero">
+  <p class="proj-hero-tag">← <a href="projects.html" style="color:inherit;text-decoration:none">All Projects</a> &nbsp;·&nbsp; BPL · 2024</p>
+  <h1 class="proj-hero-title">Balanced Plate</h1>
+  <p class="proj-hero-desc">Pantry-first AI meal planner — tell it what's in your fridge, get personalised, healthy meal suggestions powered by Claude AI. Built solo as a hobby project in two weeks.</p>
+  <div class="proj-meta-strip">
+    <div class="pms"><span class="pms-k">Role</span><span class="pms-v">Solo Developer (Hobby Project)</span></div>
+    <div class="pms"><span class="pms-k">Timeline</span><span class="pms-v">1–2 Weeks</span></div>
+    <div class="pms"><span class="pms-k">AI Model</span><span class="pms-v">Claude API (Anthropic)</span></div>
+    <div class="pms"><span class="pms-k">Type</span><span class="pms-v">Web App · Health Tech</span></div>
+  </div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 340px;gap:0;border-bottom:1px solid var(--line)">
+  <div class="proj-body">
+    <h2>What is Balanced Plate?</h2>
+    <p>Balanced Plate is a pantry-first AI meal planner. Instead of showing pre-set recipes, it starts with what you actually have — you enter your available ingredients, dietary preferences, and goals, and the Claude AI generates personalised, healthy meal suggestions tailored exactly to your situation.</p>
+    <p>The core insight is that most meal planning apps fail because they show recipes that require ingredients you don't have. Balanced Plate flips this: your pantry is the input, the meal plan is the output.</p>
+
+    <h2>Key Features</h2>
+    <div class="feat-grid">
+      <div class="feat-card"><h4>Pantry-First Logic</h4><p>Enter what's in your fridge and cupboard — get meals that use exactly those ingredients, no grocery run needed.</p></div>
+      <div class="feat-card"><h4>Claude AI Integration</h4><p>Powered by Anthropic's Claude API — generates nuanced, contextual meal suggestions with nutritional reasoning.</p></div>
+      <div class="feat-card"><h4>Dietary Preferences</h4><p>Supports vegetarian, vegan, low-carb, high-protein, and custom dietary restrictions.</p></div>
+      <div class="feat-card"><h4>Supabase Backend</h4><p>User preferences and pantry data saved in Supabase — persistent across sessions without complex setup.</p></div>
+    </div>
+
+    <h2>Tech Stack</h2>
+    <div class="stack-pills">
+      <span class="stack-pill">React</span><span class="stack-pill">Vite</span>
+      <span class="stack-pill">Tailwind CSS</span><span class="stack-pill">Claude API</span>
+      <span class="stack-pill">Supabase</span><span class="stack-pill">Vercel</span>
+    </div>
+
+    <h2>What I Learned</h2>
+    <p>This project was built as a solo hobby project with a strict 1–2 week scope — an important constraint that forced prioritisation. The biggest technical challenge was proxying the Claude API securely through Vite without exposing the API key on the client side, which required setting up a lightweight serverless function as a proxy layer.</p>
+    <p>It reinforced a core principle: scoping matters as much as building. A focused, finished project beats an ambitious, unfinished one.</p>
+  </div>
+  <div style="border-left:1px solid var(--line);padding:3rem 2rem;background:var(--white)">
+    <p style="font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);margin-bottom:1.5rem">Project Info</p>
+    <div style="display:flex;flex-direction:column;gap:1.2rem">
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Type</p><p style="font-size:.88rem">Web App · Health Tech · AI</p></div>
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Approach</p><p style="font-size:.88rem">Pantry-first meal generation</p></div>
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Built in</p><p style="font-size:.88rem">1–2 Weeks (solo)</p></div>
+      <div style="padding-top:1rem;border-top:1px solid var(--line)">
+        <a href="https://github.com/Mohanarangan-N" target="_blank" class="btn-fill" style="display:block;text-align:center">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="proj-nav">
+  <a href="project-reporteasy.html" class="pnav-link">
+    <span>← Previous</span>
+    <span class="pnav-title">ReportEasy</span>
+  </a>
+  <div></div>
+</div>
+<footer><span>Mohanarangan N. — Puducherry</span><span>© 2025</span></footer>
+<script src="nav.js"></script>
+</body></html>

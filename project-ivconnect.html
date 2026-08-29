@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>IV Connect — Mohanarangan N.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&family=Space+Mono&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="prog"></div><div id="cur"></div><div id="cur2"></div>
+<nav>
+  <a href="index.html" class="nav-logo">Mohanarangan N.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-badge">Open to work</div>
+</nav>
+
+<div class="proj-hero">
+  <p class="proj-hero-tag">← <a href="projects.html" style="color:inherit;text-decoration:none">All Projects</a> &nbsp;·&nbsp; IVC · 2024</p>
+  <h1 class="proj-hero-title">IV Connect</h1>
+  <p class="proj-hero-desc">Full-stack Industrial Visit management platform for 250+ CSE students — handling registration, payments, live tracking, real-time quiz, and post-trip feedback in one browser-based app.</p>
+  <div class="proj-meta-strip">
+    <div class="pms"><span class="pms-k">Role</span><span class="pms-v">Solo Full-stack Developer</span></div>
+    <div class="pms"><span class="pms-k">Users</span><span class="pms-v">~250 Students + Staff + HOD</span></div>
+    <div class="pms"><span class="pms-k">Live URL</span><span class="pms-v"><a href="https://iv-connect.vercel.app" target="_blank" style="color:var(--blue)">iv-connect.vercel.app</a></span></div>
+    <div class="pms"><span class="pms-k">Trip</span><span class="pms-v">Kochi, Kerala — 3 Days</span></div>
+  </div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 340px;gap:0;border-bottom:1px solid var(--line)">
+  <div class="proj-body">
+    <h2>What is IV Connect?</h2>
+    <p>IV Connect is a complete Industrial Visit management platform built for the CSE Department at SMVEC — handling the full lifecycle of a 3-day trip to Kochi, Kerala for ~250 students across 5 sections (A, B, C, D, E). The entire platform runs in a browser — no app install required — and works on mobile phones.</p>
+    <p>It was built to eliminate WhatsApp chaos, prevent payment fraud, give staff and HOD real-time visibility, and keep 250 students engaged during a multi-day trip through live features like quiz, SOS, and location sharing.</p>
+
+    <h2>The 5-Stage Platform</h2>
+    <p>The platform operates in 5 stages controlled by admin. When admin switches stages, <strong>every student's screen updates in real-time</strong> without refresh — powered by Supabase Realtime subscriptions.</p>
+    <ul>
+      <li><strong>Stage 1 — Brainstorm:</strong> Vote on destinations (skipped — Kochi confirmed)</li>
+      <li><strong>Stage 2 — Registration:</strong> 3-step form: attendance → emergency contact → payment</li>
+      <li><strong>Stage 3 — Trip Plan:</strong> Day-by-day itinerary, bus number, room allocation</li>
+      <li><strong>Stage 4 — Live Hub:</strong> Announcements, quiz, polls, photo gallery, GPS, SOS</li>
+      <li><strong>Stage 5 — Feedback:</strong> Star ratings and suggestions → HOD-ready report</li>
+    </ul>
+
+    <h2>Key Features</h2>
+    <div class="feat-grid">
+      <div class="feat-card"><h4>UTR ID Anti-Fraud</h4><p>Real-time duplicate UTR check — if a payment ID is already used, it's rejected instantly before submission.</p></div>
+      <div class="feat-card"><h4>3-Role Access</h4><p>Student, Admin, Staff — HOD sees all 250, class advisers see only their section, bus coordinators see only their bus.</p></div>
+      <div class="feat-card"><h4>Live GPS Tracking</h4><p>Students share location every 60 seconds. Staff see only their students' pins. Auto-deleted after trip ends.</p></div>
+      <div class="feat-card"><h4>SOS Button</h4><p>One-tap SOS sends exact GPS coordinates to admin and relevant staff instantly with a red alert.</p></div>
+      <div class="feat-card"><h4>Live Quiz</h4><p>Admin pushes questions, students answer from phone, leaderboard updates in real-time across all devices.</p></div>
+      <div class="feat-card"><h4>Excel Export</h4><p>Admin exports section-wise Excel sheets with all registration data in one click via SheetJS.</p></div>
+    </div>
+
+    <h2>Tech Stack</h2>
+    <div class="stack-pills">
+      <span class="stack-pill">React.js 18</span><span class="stack-pill">Vite 5</span>
+      <span class="stack-pill">Tailwind CSS</span><span class="stack-pill">Supabase (PostgreSQL)</span>
+      <span class="stack-pill">Supabase Realtime</span><span class="stack-pill">Leaflet.js</span>
+      <span class="stack-pill">SheetJS (xlsx)</span><span class="stack-pill">Recharts</span>
+      <span class="stack-pill">Vercel</span><span class="stack-pill">GitHub Codespaces</span>
+    </div>
+
+    <h2>Database</h2>
+    <p>12 tables in Supabase PostgreSQL — covering student master data, registrations, staff accounts, live locations, announcements, quiz, photos, and feedback. Custom authentication using Register Number + Date of Birth cross-matching — no email accounts needed for 250 students.</p>
+  </div>
+  <div style="border-left:1px solid var(--line);padding:3rem 2rem;background:var(--white)">
+    <p style="font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);margin-bottom:1.5rem">Project Info</p>
+    <div style="display:flex;flex-direction:column;gap:1.2rem">
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Type</p><p style="font-size:.88rem">Full-stack Web Application</p></div>
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Scale</p><p style="font-size:.88rem">250+ concurrent users</p></div>
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Tables</p><p style="font-size:.88rem">12 Supabase tables</p></div>
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Roles</p><p style="font-size:.88rem">Student, Admin, HOD, Adviser, Bus Coord.</p></div>
+      <div style="padding-top:1rem;border-top:1px solid var(--line)">
+        <a href="https://iv-connect.vercel.app" target="_blank" class="btn-fill" style="display:block;text-align:center">View Live</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="proj-nav">
+  <a href="project-civitrack.html" class="pnav-link">
+    <span>← Previous</span>
+    <span class="pnav-title">CiviTrack</span>
+  </a>
+  <a href="project-reporteasy.html" class="pnav-link" style="text-align:right">
+    <span>Next Project →</span>
+    <span class="pnav-title">ReportEasy</span>
+  </a>
+</div>
+<footer><span>Mohanarangan N. — Puducherry</span><span>© 2025</span></footer>
+<script src="nav.js"></script>
+</body></html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>ReportEasy — Mohanarangan N.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&family=Space+Mono&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="prog"></div><div id="cur"></div><div id="cur2"></div>
+<nav>
+  <a href="index.html" class="nav-logo">Mohanarangan N.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-badge">Open to work</div>
+</nav>
+
+<div class="proj-hero">
+  <p class="proj-hero-tag">← <a href="projects.html" style="color:inherit;text-decoration:none">All Projects</a> &nbsp;·&nbsp; RPE · 2024</p>
+  <h1 class="proj-hero-title">ReportEasy</h1>
+  <p class="proj-hero-desc">AI-powered medical lab report explainer SaaS — upload any lab report, get a clear, plain-language explanation instantly. Built for global markets with geo-based pricing.</p>
+  <div class="proj-meta-strip">
+    <div class="pms"><span class="pms-k">Role</span><span class="pms-v">Solo Developer</span></div>
+    <div class="pms"><span class="pms-k">Type</span><span class="pms-v">SaaS · Mobile App</span></div>
+    <div class="pms"><span class="pms-k">Target</span><span class="pms-v">Global (India + International)</span></div>
+    <div class="pms"><span class="pms-k">AI Model</span><span class="pms-v">GPT-4o via GitHub Models</span></div>
+  </div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 340px;gap:0;border-bottom:1px solid var(--line)">
+  <div class="proj-body">
+    <h2>What is ReportEasy?</h2>
+    <p>Medical lab reports are filled with technical jargon — haematology panels, lipid profiles, thyroid markers — that most patients don't understand. ReportEasy solves this by letting anyone upload a lab report and receive a simple, plain-language explanation of every value, what it means, and what to ask their doctor.</p>
+    <p>It targets a global market with geo-based pricing — Lemon Squeezy for international payments and Razorpay for Indian users — making it accessible and commercially viable from launch.</p>
+
+    <h2>Key Features</h2>
+    <div class="feat-grid">
+      <div class="feat-card"><h4>GPT-4o Powered</h4><p>Uses GPT-4o via GitHub Models API to analyse lab reports — the most capable model for medical context understanding.</p></div>
+      <div class="feat-card"><h4>Geo-based Pricing</h4><p>Indian users pay via Razorpay in INR. International users pay via Lemon Squeezy — smart pricing per market.</p></div>
+      <div class="feat-card"><h4>Google OAuth</h4><p>One-tap sign-in with Google — no password setup required. Phone OTP as fallback authentication.</p></div>
+      <div class="feat-card"><h4>Cross-platform</h4><p>Built with Expo + React Native — runs on iOS, Android, and web from a single codebase.</p></div>
+    </div>
+
+    <h2>Tech Stack</h2>
+    <div class="stack-pills">
+      <span class="stack-pill">Expo</span><span class="stack-pill">React Native</span>
+      <span class="stack-pill">Supabase</span><span class="stack-pill">GPT-4o</span>
+      <span class="stack-pill">GitHub Models API</span><span class="stack-pill">Lemon Squeezy</span>
+      <span class="stack-pill">Razorpay</span><span class="stack-pill">Google OAuth</span>
+      <span class="stack-pill">Vercel</span>
+    </div>
+
+    <h2>Status</h2>
+    <p>ReportEasy was developed and deployed. A redirect loop bug in the auth flow was identified and the project was planned for a clean rebuild from scratch — a decision that reflects a key learning: sometimes rebuilding with better architecture is faster than debugging deeply nested state issues.</p>
+  </div>
+  <div style="border-left:1px solid var(--line);padding:3rem 2rem;background:var(--white)">
+    <p style="font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);margin-bottom:1.5rem">Project Info</p>
+    <div style="display:flex;flex-direction:column;gap:1.2rem">
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Type</p><p style="font-size:.88rem">SaaS · Health Tech · Mobile</p></div>
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Monetisation</p><p style="font-size:.88rem">Lemon Squeezy + Razorpay</p></div>
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Auth</p><p style="font-size:.88rem">Google OAuth + Phone OTP</p></div>
+      <div><p style="font-family:var(--mono);font-size:.58rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:.3rem">Status</p><p style="font-size:.88rem">V2 Rebuild Planned</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="proj-nav">
+  <a href="project-ivconnect.html" class="pnav-link">
+    <span>← Previous</span>
+    <span class="pnav-title">IV Connect</span>
+  </a>
+  <a href="project-balancedplate.html" class="pnav-link" style="text-align:right">
+    <span>Next Project →</span>
+    <span class="pnav-title">Balanced Plate</span>
+  </a>
+</div>
+<footer><span>Mohanarangan N. — Puducherry</span><span>© 2025</span></footer>
+<script src="nav.js"></script>
+</body></html>
